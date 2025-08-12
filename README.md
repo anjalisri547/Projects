@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# ReactProjects
+Full-featured MERN stack e-commerce site with user authentication, admin dashboard, and dynamic product management and A responsive Instagram-style app built with React and Firebase featuring posts, likes, comments, and user profiles.
+>>>>>>> 36a766c977ed97db3b1b4a854c3154580258831c
